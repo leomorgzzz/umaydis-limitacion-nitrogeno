@@ -1,0 +1,21 @@
+ontologia	categoria	sobreexpresados	subexpresados
+Molecular Function	Unclassified	11	17
+Molecular Function	catalytic activity	10	3
+Molecular Function	transporter activity	7	1
+Molecular Function	binding	0	4
+Molecular Function	ATP-dependent activity	0	1
+Molecular Function	antioxidant activity	0	1
+Molecular Function	transcription regulator activity	0	1
+Biological Process	Unclassified	17	19
+Biological Process	cellular process	7	4
+Biological Process	localization	7	1
+Biological Process	metabolic process	4	3
+Biological Process	homeostatic process	2	1
+Biological Process	biological regulation	0	1
+Biological Process	response to stimulus	0	1
+Protein Class	Unclassified	7	14
+Protein Class	metabolite interconversion enzyme	11	6
+Protein Class	transporter	9	1
+Protein Class	protein modifying enzyme	1	0
+Protein Class	gene-specific transcriptional regulator	0	2
+Protein Class	RNA metabolism protein	0	1

@@ -1,0 +1,16 @@
+# derivados (se regeneran con los scripts)
+resultados/
+
+# conteos del curso: quitar esta linea si la maestra autoriza publicarlos
+data/conteos/*.txt
+
+# lecturas y alineamientos
+*.fastq*
+*.fq*
+*.bam
+*.bai
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
