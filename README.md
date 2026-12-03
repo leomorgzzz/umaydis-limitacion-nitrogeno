@@ -32,16 +32,6 @@ figuras/                       figuras finales a 300 dpi
 resultados/                    archivos intermedios (se generan con los scripts)
 ```
 
-## Requisitos
-
-R (≥ 4.3) con los paquetes edgeR (Bioconductor), ggplot2, openxlsx y magick.
-
-```r
-install.packages(c("ggplot2", "openxlsx", "magick", "BiocManager"))
-BiocManager::install("edgeR")
-```
-
-En Fedora, magick necesita `sudo dnf install ImageMagick-c++-devel`.
 
 ## Flujo de trabajo
 
