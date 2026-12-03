@@ -9,7 +9,7 @@ library(edgeR)
 
 f_conteos <- "data/conteos/matriz-usty-35ctrl36trat.txt"
 if (!file.exists(f_conteos)) {
-  stop("No encuentro ", f_conteos, ". Copia ahi la matriz de conteos.")
+  stop("No encuentro ", f_conteos, ". Copia aqui la matriz de conteos.")
 }
 
 counts <- as.matrix(read.delim(f_conteos, row.names = 1))
@@ -17,7 +17,7 @@ cat("Genes en la matriz:", nrow(counts), "\n")
 
 grp <- factor(c("m35", "m36"))
 dgeUsty <- DGEList(counts = counts, group = grp)
-dgeUsty <- calcNormFactors(dgeUsty)               # normalizacion TMM
+dgeUsty <- calcNormFactors(dgeUsty)             
 
 # sin replicas: dispersion fija (BCV aprox. 0.34)
 et <- exactTest(dgeUsty, dispersion = 0.1134815, pair = c("m35", "m36"))
