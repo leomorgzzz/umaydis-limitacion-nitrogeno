@@ -103,4 +103,3 @@ UniProt, los conteos de KEGG y PANTHER y los mapas coloreados. Para correr
 - Thomas, P. D., et al. (2022). PANTHER: Making genome-scale phylogenetics accessible to all. *Protein Science, 31*(1), 8–22.
 - UniProt Consortium. (2025). UniProt: The Universal Protein Knowledgebase in 2025. *Nucleic Acids Research, 53*(D1), D609–D617.
 
-Los mapas de KEGG se usan con fines académicos y deben citarse como Kanehisa y Sato (2020).
