@@ -87,11 +87,6 @@ Rscript R/fig4_mapas_kegg.R
 Rscript R/fig5_panther.R
 ```
 
-`fig4_mapas_kegg.R` recorta uma00910 a la parte de arriba más la fila de
-reducción asimilatoria de nitrato, y uma00250 a la mitad de abajo, donde están
-la GDH y la GABA aminotransferasa. Las coordenadas de recorte son para los
-mapas 2x incluidos. Si se descargan de nuevo con otro tamaño, hay que
-ajustarlas.
 
 ## Datos
 
