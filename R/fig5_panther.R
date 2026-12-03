@@ -20,7 +20,6 @@ pan <- rbind(
   data.frame(ontologia = tab$ontologia, cat = tab$categoria,
              n = tab$subexpresados, grupo = lab_sub))
 
-# quitar los ceros para que no dejen un hueco junto a la barra
 pan <- pan[pan$n > 0, ]
 
 pan$cat <- factor(pan$cat, levels = rev(unique(tab$categoria)))
